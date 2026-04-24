@@ -1,0 +1,28 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "smartmap-68b57",
+          "appId": "1:670409525996:android:6a62b27451aec0a2a8f3c9",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "smartmap-68b57",
+          "configurations": {
+            "android": "1:670409525996:android:6a62b27451aec0a2a8f3c9",
+            "ios": "1:670409525996:ios:9d98e8a6da36023ca8f3c9"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}

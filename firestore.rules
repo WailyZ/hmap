@@ -1,0 +1,27 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid} {
+      allow read: if request.auth != null;
+      allow write: if request.auth.uid == uid;
+    }
+    match /friendships/{id} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null
+        && request.resource.data.user1 == request.auth.uid;
+      allow update, delete:
+        if request.auth.uid == resource.data.user1
+        || request.auth.uid == resource.data.user2;
+    }
+    match /places/{id} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null
+        && request.resource.data.createdBy == request.auth.uid;
+      allow update, delete:
+        if request.auth.uid == resource.data.createdBy;
+    }
+    match /place_visibility/{id} {
+      allow read, write: if request.auth != null;
+    }
+  }
+}

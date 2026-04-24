@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "670409525996",
+    "project_id": "smartmap-68b57",
+    "storage_bucket": "smartmap-68b57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670409525996:android:6a62b27451aec0a2a8f3c9",
+        "android_client_info": {
+          "package_name": "com.arabaev.hmap.hmap"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "670409525996-nlav5tr7r3njhm80629k8oppep7hr5iu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYkiz_5e8q0tgxUFJpZsXnxrrGJKLxn1w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "670409525996-nlav5tr7r3njhm80629k8oppep7hr5iu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "670409525996-hk3bo37754hjqd53mtnmhvek8m578bg3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.arabaev.umap"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
